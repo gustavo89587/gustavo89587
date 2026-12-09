@@ -10,7 +10,7 @@ I build and test controls that decide whether an AI agent can execute a specific
 
 | Project | What to look at |
 | --- | --- |
-| [Vortex DFS](https://github.com/okamoto-security-labs/Vortex-DFS) | An experimental Rust authorization layer that checks policy before an agent reaches a tool and records the decision. Start with the [booking example](https://github.com/okamoto-security-labs/Vortex-DFS#booking-example) or the [runtime-failure conformance harness](https://github.com/okamoto-security-labs/Vortex-DFS/blob/main/docs/runtime-failure-conformance-harness.md). |
+| [Vortex DFS](https://github.com/okamoto-security-labs/Vortex-DFS) | An experimental Rust authorization layer that checks policy before an agent reaches a tool and records the decision. Start with the [runtime-failure conformance harness](https://github.com/okamoto-security-labs/Vortex-DFS/blob/main/docs/runtime-failure-conformance-harness.md). |
 | [Terminal-Bench Agent Evaluation](https://github.com/gustavo89587/terminal-bench-agent-evaluation) | A hands-on evaluation using positive and negative controls to distinguish agent performance from verifier or infrastructure failures. |
 
 ## Open-source contributions
